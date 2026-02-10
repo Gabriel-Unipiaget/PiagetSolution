@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiDevOps", "ApiDevOps\ApiDevOps.csproj", "{59AF1251-305D-47CE-91CA-62DD6394E786}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domain", "Domain\Domain.csproj", "{19C94AA7-0F42-4A8E-B6F2-4ACBA2574BD3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{59AF1251-305D-47CE-91CA-62DD6394E786}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59AF1251-305D-47CE-91CA-62DD6394E786}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59AF1251-305D-47CE-91CA-62DD6394E786}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59AF1251-305D-47CE-91CA-62DD6394E786}.Release|Any CPU.Build.0 = Release|Any CPU
+		{19C94AA7-0F42-4A8E-B6F2-4ACBA2574BD3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{19C94AA7-0F42-4A8E-B6F2-4ACBA2574BD3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{19C94AA7-0F42-4A8E-B6F2-4ACBA2574BD3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{19C94AA7-0F42-4A8E-B6F2-4ACBA2574BD3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2EB2122C-09D8-48F5-AAA9-8695486B6EF9}
+	EndGlobalSection
+EndGlobal
